@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV | John Njenga Wangechi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Library for direct high-quality PDF generation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        @media print {
+            .no-print { display: none; }
+            body { 
+                background-color: white !important; 
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+            .print-shadow-none { 
+                box-shadow: none !important; 
+                border: none !important;
+            }
+            /* Force desktop grid proportions and alignment on paper */
+            .grid { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+            aside { grid-column: span 1 / span 1 !important; border-right: 1px solid #e2e8f0 !important; }
+            main { grid-column: span 2 / span 2 !important; }
+            header { flex-direction: row !important; text-align: left !important; }
+            header div.flex { flex-direction: row !important; text-align: left !important; }
+            header .text-center { text-align: left !important; }
+            header .md\:text-right { text-align: right !important; flex: 1; }
+        }
+    </style>
+</head>
+<body class="bg-slate-100 py-10 px-4">
+    <div id="cv-card" class="max-w-4xl mx-auto bg-white shadow-xl rounded-sm overflow-hidden print-shadow-none">
+        <!-- Header -->
+        <header class="bg-slate-900 text-white p-10 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex flex-col md:flex-row items-center gap-6 text-center md:text-left">
+                <img src="passport.jpg" alt="John Njenga Wangechi" class="w-32 h-32 rounded-full border-4 border-blue-600 object-cover shadow-lg bg-slate-800">
+                <div>
+                    <h1 class="text-4xl font-bold tracking-tight">JOHN NJENGA WANGECHI</h1>
+                    <p class="text-blue-400 font-medium text-lg mt-1 uppercase tracking-widest">Graphic Designer & Frontend Developer</p>
+                </div>
+            </div>
+            <div class="text-center md:text-right space-y-4 text-sm text-slate-300">
+                <div class="space-y-2">
+                    <p><i class="fa-solid fa-envelope mr-2"></i>jnjenga6380@gmail.com</p>
+                    <p><i class="fa-solid fa-phone mr-2"></i>+254 794 784 892</p>
+                    <p><i class="fa-solid fa-location-dot mr-2"></i>Nairobi, Kenya</p>
+                </div>
+                <button onclick="downloadPDF()" class="no-print bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-semibold transition-all shadow-lg flex items-center justify-center mx-auto md:ml-auto">
+                    <i class="fa-solid fa-download mr-2"></i>Download PDF
+                </button>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-3">
+            <!-- Left Column -->
+            <aside class="bg-slate-50 p-8 border-r border-slate-200">
+                <section class="mb-8">
+                    <h2 class="text-sm font-bold text-slate-900 uppercase tracking-wider mb-4 border-b-2 border-blue-600 inline-block">Skills</h2>
+                    <div class="space-y-5 mt-4">
+                        <div>
+                            <p class="text-[10px] font-bold text-slate-500 uppercase tracking-tighter">Graphic Design</p>
+                            <div class="w-full bg-slate-200 h-1.5 rounded-full mt-1">
+                                <div class="bg-blue-600 h-1.5 rounded-full" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-[10px] font-bold text-slate-500 uppercase tracking-tighter">UI/UX Design</p>
+                            <div class="w-full bg-slate-200 h-1.5 rounded-full mt-1">
+                                <div class="bg-blue-600 h-1.5 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-[10px] font-bold text-slate-500 uppercase tracking-tighter">Frontend (JS/React/Tailwind)</p>
+                            <div class="w-full bg-slate-200 h-1.5 rounded-full mt-1">
+                                <div class="bg-blue-600 h-1.5 rounded-full" style="width: 82%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="mb-8">
+                    <h2 class="text-sm font-bold text-slate-900 uppercase tracking-wider mb-4 border-b-2 border-blue-600 inline-block">Software</h2>
+                    <ul class="text-sm text-slate-600 space-y-2">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-blue-600 mr-2"></i>Adobe Illustrator</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-blue-600 mr-2"></i>Adobe Photoshop</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-blue-600 mr-2"></i>Figma (UI/UX)</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-blue-600 mr-2"></i>VS Code & Git</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2 class="text-sm font-bold text-slate-900 uppercase tracking-wider mb-4 border-b-2 border-blue-600 inline-block">Languages</h2>
+                    <ul class="text-sm text-slate-600 space-y-1">
+                        <li>English (Professional)</li>
+                        <li>Swahili (Native)</li>
+                    </ul>
+                </section>
+
+                <!-- QR Code Section -->
+                <section class="mt-8">
+                    <h2 class="text-sm font-bold text-slate-900 uppercase tracking-wider mb-4 border-b-2 border-blue-600 inline-block">Digital Portfolio</h2>
+                    <div class="bg-white p-2 inline-block border border-slate-200 rounded shadow-sm">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://johnnjenga.github.io" alt="Portfolio QR Code" class="w-28 h-28">
+                    </div>
+                    <p class="text-[10px] text-slate-500 mt-2 italic leading-tight uppercase">Scan to view my <br> live portfolio online</p>
+                </section>
+            </aside>
+
+            <!-- Right Column -->
+            <main class="md:col-span-2 p-10">
+                <section class="mb-10">
+                    <h2 class="text-xl font-bold text-slate-900 mb-4 flex items-center">
+                        <i class="fa-solid fa-user text-blue-600 mr-3"></i>Professional Summary
+                    </h2>
+                    <p class="text-slate-700 leading-relaxed font-medium">
+                        Dedicated Business Information Technology student and Creative Professional with a diverse background in sales, safety, and graphic design. 
+                        Specialized in creating high-impact visual assets and translating them into responsive, modern web interfaces. 
+                        Expert in Adobe Creative Suite and modern CSS frameworks like Tailwind.
+                    </p>
+                </section>
+
+                <section class="mb-10">
+                    <h2 class="text-xl font-bold text-slate-900 mb-4 flex items-center">
+                        <i class="fa-solid fa-briefcase text-blue-600 mr-3"></i>Work Experience
+                    </h2>
+                    <div class="space-y-6">
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-lg">Junior Graphic Designer</h3>
+                            <p class="text-sm text-slate-500 italic">Freelance (Part-time) | Nairobi, Kenya | 2022 - Present</p>
+                            <ul class="list-disc list-inside text-sm text-slate-600 mt-2 space-y-1">
+                                <li>Designing compelling visual content for diverse clients, including logos and marketing materials.</li>
+                                <li>Creating social media graphics and digital assets that align with client brand identities.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-lg">Lifeguard</h3>
+                            <p class="text-sm text-slate-500 italic">Idyllic Restaurant, Kamiti Road | Nairobi, Kenya</p>
+                            <ul class="list-disc list-inside text-sm text-slate-600 mt-2 space-y-1">
+                                <li>Ensuring the safety of guests by maintaining constant surveillance of the pool area.</li>
+                                <li>Providing immediate emergency assistance and first aid when required.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-lg">Sales Representative</h3>
+                            <p class="text-sm text-slate-500 italic">Magen Hardware | Nairobi, Kenya</p>
+                            <ul class="list-disc list-inside text-sm text-slate-600 mt-2 space-y-1">
+                                <li>Managing customer inquiries and providing expert advice on hardware products and tools.</li>
+                                <li>Driving sales growth through excellent customer service and product knowledge.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="mb-10">
+                    <h2 class="text-xl font-bold text-slate-900 mb-4 flex items-center">
+                        <i class="fa-solid fa-lightbulb text-blue-600 mr-3"></i>Conceptual & Self-Training Projects
+                    </h2>
+                    <p class="text-sm text-slate-500 mb-4 italic">Note: Most of the following projects, including posters and logos, were developed as part of independent training to sharpen my creative and technical skills.</p>
+                    <div class="space-y-6">
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-lg">Visual Identity & Branding (Conceptual)</h3>
+                            <p class="text-sm text-slate-600 mt-1">
+                                <span class="font-semibold text-blue-600">Nyoa Barbershop, Njenga Motors.</span>
+                                Practised developing comprehensive brand identities, including logos and packaging concepts, to explore diverse design aesthetics.
+                            </p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-lg">Web Development Foundations (Training)</h3>
+                            <p class="text-sm text-slate-600 mt-1">
+                                Built responsive portfolio concepts and project galleries using <span class="font-semibold text-blue-600">HTML, Tailwind CSS, and JavaScript</span> to master modern frontend workflows.
+                            </p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-lg">Commercial & Digital Marketing (Conceptual)</h3>
+                            <p class="text-sm text-slate-600 mt-1">
+                                <span class="font-semibold text-blue-600">Iphone 17 Series, Galaxy VFold 7, Kaparo Menu Design.</span>
+                                Practiced creating high-impact marketing materials for consumer electronics and hospitality industries.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-xl font-bold text-slate-900 mb-4 flex items-center">
+                        <i class="fa-solid fa-graduation-cap text-blue-600 mr-3"></i>Education
+                    </h2>
+                    <div class="space-y-4">
+                        <div>
+                            <h3 class="font-bold text-slate-900">Bachelor of Business Information Technology (BBIT)</h3>
+                            <p class="text-sm text-slate-500">The Co-operative University of Kenya | 2024 - 2028 (Expected)</p>
+                            <p class="text-sm text-slate-600 mt-1">Currently pursuing studies in the intersection of business management and information technology systems.</p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-900">Kenya Certificate of Secondary Education (KCSE)</h3>
+                            <p class="text-sm text-slate-500">Gititu High School</p>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-slate-900">Kenya Certificate of Primary Education (KCPE)</h3>
+                            <p class="text-sm text-slate-500">Kamiti Primary School</p>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <!-- Floating Action Buttons -->
+    <div class="fixed bottom-8 right-8 flex flex-col gap-4 no-print">
+        <button onclick="downloadPDF()" class="bg-blue-600 text-white p-4 rounded-full shadow-lg hover:bg-blue-700 transition-all" title="Download PDF">
+            <i class="fa-solid fa-file-pdf text-xl"></i>
+        </button>
+        <a href="index.html" class="bg-slate-900 text-white p-4 rounded-full shadow-lg hover:bg-slate-800 transition-all text-center" title="Back to Portfolio">
+            <i class="fa-solid fa-arrow-left text-xl"></i>
+        </a>
+    </div>
+
+    <script>
+        function downloadPDF() {
+            const element = document.getElementById('cv-card');
+            const opt = {
+                margin: 0,
+                filename: 'John_Njenga_Wangechi_CV.pdf',
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { 
+                    scale: 2, 
+                    useCORS: true, 
+                    letterRendering: true 
+                },
+                jsPDF: { unit: 'in', format: 'a4', orientation: 'portrait' }
+            };
+            // New promise-based usage:
+            html2pdf().set(opt).from(element).save();
+        }
+
+        // Auto-download check for ?download=true parameter
+        window.onload = () => {
+            if (new URLSearchParams(window.location.search).get('download') === 'true') {
+                setTimeout(downloadPDF, 1500); // Slight delay for fonts/images
+            }
+        };
+    </script>
+</body>
+</html>

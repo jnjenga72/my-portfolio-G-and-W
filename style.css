@@ -1,0 +1,19 @@
+/* Essential styles that complement Tailwind */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.typewriter-cursor {
+    border-right: 3px solid #2563eb;
+    animation: blink 0.75s step-end infinite;
+}
+
+@keyframes blink {
+    from, to { border-color: transparent }
+    50% { border-color: #2563eb; }
+}

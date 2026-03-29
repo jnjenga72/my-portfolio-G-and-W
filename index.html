@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Njenga Wangechi | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.6s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 font-['Inter'] text-slate-900">
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <nav class="max-w-7xl mx-auto px-6 h-16 flex justify-between items-center">
+            <div class="text-xl tracking-tight font-bold text-blue-600">JOHN NJENGA</div>
+            <ul class="flex space-x-8 font-medium text-sm uppercase tracking-wider">
+                <li><a href="#hero" class="hover:text-blue-600 transition-colors">Home</a></li>
+                <li><a href="projects.html" class="hover:text-blue-600 transition-colors">Work</a></li>
+                <li><a href="cv.html" class="hover:text-blue-600 transition-colors">CV</a></li>
+                <li><a href="https://github.com/JohnNjenga" target="_blank" class="hover:text-blue-600 transition-colors">GitHub</a></li>
+                <li><a href="#contact" class="hover:text-blue-600 transition-colors">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="py-32 px-6 text-center animate-fade-in-up">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-blue-600 font-bold tracking-widest uppercase text-sm mb-4">Welcome to my portfolio</h2>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 tracking-tight">
+                Hi, I'm John Njenga Wangechi
+            </h1>
+            <div class="text-2xl md:text-4xl font-semibold mb-10 h-12">
+                I am a <span id="typewriter" class="bg-gradient-to-r from-blue-600 via-purple-500 to-indigo-600 bg-clip-text text-transparent border-r-4 border-blue-600 pr-1 typewriter-cursor"></span>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="projects.html" class="bg-blue-600 text-white px-8 py-4 rounded-xl font-semibold shadow-lg shadow-blue-200 hover:bg-blue-700 hover:-translate-y-1 transition-all">
+                    <i class="fa-solid fa-briefcase mr-2"></i>View Work
+                </a>
+                <a href="cv.html" class="bg-white text-slate-900 border border-slate-200 px-8 py-4 rounded-xl font-semibold hover:bg-slate-50 hover:-translate-y-1 transition-all">
+                    <i class="fa-solid fa-eye mr-2"></i>View CV
+                </a>
+                <a href="cv.html?download=true" class="bg-slate-100 text-slate-700 border border-slate-200 px-8 py-4 rounded-xl font-semibold hover:bg-slate-200 hover:-translate-y-1 transition-all">
+                    <i class="fa-solid fa-download mr-2"></i>Download CV
+                </a>
+                <a href="https://github.com/JohnNjenga" target="_blank" class="bg-slate-900 text-white px-8 py-4 rounded-xl font-semibold shadow-lg shadow-slate-300 hover:bg-slate-800 hover:-translate-y-1 transition-all">
+                    <i class="fa-brands fa-github mr-2"></i>GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <main class="max-w-7xl mx-auto px-6 pb-24" id="projects">
+        <h2 class="text-2xl font-bold mb-12 flex items-center gap-4">
+            Conceptual & Training Projects
+            <span class="h-px flex-1 bg-slate-200"></span>
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Haaland Poster -->
+            <article class="group bg-white rounded-2xl p-4 border border-slate-200 hover:shadow-2xl transition-all duration-500 animate-fade-in-up" style="animation-delay: 0.1s">
+                <div class="overflow-hidden rounded-xl mb-4">
+                    <img src="haaland.png" alt="Haaland Poster" class="w-full group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <h3 class="text-lg font-bold">Haaland Sports Concept</h3>
+                <p class="text-slate-500 text-sm mt-2 mb-4 line-clamp-2">Dynamic sports graphic study featuring Erling Haaland with bold typography and high-impact visual effects.</p>
+            </article>
+
+            <!-- Nyoa Barbershop -->
+            <article class="group bg-white rounded-2xl p-4 border border-slate-200 hover:shadow-2xl transition-all duration-500 animate-fade-in-up" style="animation-delay: 0.2s">
+                <div class="overflow-hidden rounded-xl mb-4">
+                    <img src="nyoa barbershop.png" alt="Nyoa Barbershop" class="w-full group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <h3 class="text-lg font-bold">Nyoa Barbershop Concept</h3>
+                <p class="text-slate-500 text-sm mt-2 mb-4 line-clamp-2">Conceptual brand identity design for a professional barbershop, exploring sharp and modern aesthetics.</p>
+            </article>
+
+            <!-- Kaparo Restaurant Menu -->
+            <article class="group bg-white rounded-2xl p-4 border border-slate-200 hover:shadow-2xl transition-all duration-500 animate-fade-in-up" style="animation-delay: 0.3s">
+                <div class="overflow-hidden rounded-xl mb-4">
+                    <img src="menu.jpg" alt="Kaparo Restaurant Menu" class="w-full group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <h3 class="text-lg font-bold">Kaparo Restaurant Concept</h3>
+                <p class="text-slate-500 text-sm mt-2 mb-4 line-clamp-2">A conceptual rustic menu design for Kaparo Restaurant, emphasizing clean layout and readability.</p>
+            </article>
+
+            <!-- Njenga Car Hire -->
+            <article class="group bg-white rounded-2xl p-4 border border-slate-200 hover:shadow-2xl transition-all duration-500 animate-fade-in-up" style="animation-delay: 0.4s">
+                <div class="overflow-hidden rounded-xl mb-4">
+                    <img src="carhire.jpg" alt="Njenga Car Hire" class="w-full group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <h3 class="text-lg font-bold">Njenga Car Hire Poster</h3>
+                <p class="text-slate-500 text-sm mt-2 mb-4 line-clamp-2">Conceptual promotional poster design for a car rental service, utilizing bold typography and vibrant car imagery.</p>
+            </article>
+        </div>
+    </main>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-white border-y border-slate-200 py-24 px-6 mb-24">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-4">Let's Work Together</h2>
+            <p class="text-slate-500 mb-12">Available for freelance and full-time opportunities.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <a href="https://github.com/JohnNjenga" target="_blank" class="p-8 rounded-2xl bg-slate-900 border border-slate-800 group hover:scale-105 transition-all text-white">
+                    <i class="fa-brands fa-github text-4xl mb-4 text-white"></i>
+                    <h3 class="font-bold text-lg text-white">GitHub</h3>
+                    <p class="text-slate-400 font-medium">@JohnNjenga</p>
+                </a>
+
+                <a href="https://wa.me/254794784892" target="_blank" class="p-8 rounded-2xl bg-green-50 border border-green-100 group hover:scale-105 transition-all">
+                    <i class="fa-brands fa-whatsapp text-4xl text-green-600 mb-4"></i>
+                    <h3 class="font-bold text-lg">WhatsApp</h3>
+                    <p class="text-green-700 font-medium">+254 794 784 892</p>
+                </a>
+                <a href="mailto:jnjenga6380@gmail.com" class="p-8 rounded-2xl bg-blue-50 border border-blue-100 group hover:scale-105 transition-all">
+                    <i class="fa-solid fa-envelope text-4xl text-blue-600 mb-4"></i>
+                    <h3 class="font-bold text-lg">Email Me</h3>
+                    <p class="text-blue-700 font-medium">jnjenga6380@gmail.com</p>
+                </a>
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 group">
+                    <i class="fa-solid fa-location-dot text-4xl text-slate-600 mb-4"></i>
+                    <h3 class="font-bold text-lg">Location</h3>
+                    <p class="text-slate-600 font-medium">Nairobi, Kenya</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Overlay -->
+    <div id="lightbox" class="fixed inset-0 z-[100] bg-black/95 flex items-center justify-center p-4 md:p-12 opacity-0 pointer-events-none transition-opacity duration-300">
+        <button id="close-lightbox" class="absolute top-6 right-6 text-white hover:text-blue-600 transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+        <img id="lightbox-img" src="" alt="" class="max-h-full max-w-full rounded-lg shadow-2xl transform scale-95 transition-transform duration-300">
+    </div>
+
+    <script>
+        // Typewriter Effect
+        const textElement = document.getElementById('typewriter');
+        const phrases = ['Graphic Designer', 'Frontend Developer', 'UI/UX Designer'];
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        let typeSpeed = 150;
+
+        function type() {
+            const currentPhrase = phrases[phraseIndex];
+            
+            if (isDeleting) {
+                textElement.textContent = currentPhrase.substring(0, charIndex - 1);
+                charIndex--;
+                typeSpeed = 75;
+            } else {
+                textElement.textContent = currentPhrase.substring(0, charIndex + 1);
+                charIndex++;
+                typeSpeed = 150;
+            }
+
+            if (!isDeleting && charIndex === currentPhrase.length) {
+                isDeleting = true;
+                typeSpeed = 2000; // Pause at end
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+                typeSpeed = 500;
+            }
+
+            setTimeout(type, typeSpeed);
+        }
+        
+        document.addEventListener('DOMContentLoaded', type);
+
+        // Lightbox Script
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const closeBtn = document.getElementById('close-lightbox');
+        const projectImages = document.querySelectorAll('.group img');
+
+        projectImages.forEach(img => {
+            img.classList.add('cursor-zoom-in');
+            img.addEventListener('click', () => {
+                lightboxImg.src = img.src;
+                lightboxImg.alt = img.alt;
+                lightbox.classList.remove('opacity-0', 'pointer-events-none');
+                setTimeout(() => lightboxImg.classList.remove('scale-95'), 10);
+            });
+        });
+
+        const closeLightbox = () => {
+            lightbox.classList.add('opacity-0', 'pointer-events-none');
+            lightboxImg.classList.add('scale-95');
+        };
+
+        closeBtn.addEventListener('click', closeLightbox);
+        lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
+    </script>
+</body>
+</html>
